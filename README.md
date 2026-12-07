@@ -32,6 +32,7 @@ I turn data into clear, actionable insights and design user-centered digital sol
 |---|---|---|
 | [Saudi Gov Services QA](https://github.com/rawabi3/saudi-gov-services-qa) | QA assistant for Saudi e-services comparing a base LLM, LoRA fine-tuning and RAG, evaluated with an LLM judge | Python, Transformers, PEFT, RAG, Gradio |
 | [Movie Recommender](https://github.com/rawabi3/movie-recommender) | Web app that recommends movies, built with Streamlit and the TMDB API | Python, Streamlit |
+| [Teachme – UX Case Study](https://github.com/rawabi3/Teachme-UX-Case-Study) | UX/UI case study for a tutoring app: iOS app, web dashboard and website ([Behance](https://www.behance.net/gallery/217720717/Teachme)) | UX/UI Design |
 | [Saudi AI Experience](https://github.com/rawabi3/saudi-ai-experience) | Bilingual travel website with an AI trip planner for exploring Saudi Arabia | HTML, CSS, JavaScript |
 | [University of Tabuk Graduates Dashboard](https://github.com/rawabi3/University-of-tabuk) | Interactive dashboard of graduates by gender, nationality and major | Power BI |
 | [Construction Permits – Tabuk](https://github.com/rawabi3/Construction-Permit-Statistics-Tabuk) | Statistics of construction permits in the Tabuk region | Power BI |
