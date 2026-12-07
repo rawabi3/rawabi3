@@ -4,7 +4,7 @@
 I turn data into clear, actionable insights and design user-centered digital solutions, with a focus on data-driven decision-making aligned with Saudi Vision 2030.
 
 - 📊 Data analysis and dashboards with **Power BI** and **Excel**
-- 🐍 Currently building AI and data projects with **Python, NumPy, Pandas, Matplotlib and OpenCV**
+- 🤖 Building AI projects with **Python**: LLM fine-tuning (LoRA), RAG, NumPy, Pandas and OpenCV
 - 🎨 UX/UI design for clear, user-friendly interfaces
 - 🌐 Arabic (native) · English (proficient)
 
@@ -15,6 +15,8 @@ I turn data into clear, actionable insights and design user-centered digital sol
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
@@ -28,6 +30,7 @@ I turn data into clear, actionable insights and design user-centered digital sol
 
 | Project | Description | Tools |
 |---|---|---|
+| [Saudi Gov Services QA](https://github.com/rawabi3/saudi-gov-services-qa) | QA assistant for Saudi e-services comparing a base LLM, LoRA fine-tuning and RAG, evaluated with an LLM judge | Python, Transformers, PEFT, RAG, Gradio |
 | [Movie Recommender](https://github.com/rawabi3/movie-recommender) | Web app that recommends movies, built with Streamlit and the TMDB API | Python, Streamlit |
 | [Saudi AI Experience](https://github.com/rawabi3/saudi-ai-experience) | Bilingual travel website with an AI trip planner for exploring Saudi Arabia | HTML, CSS, JavaScript |
 | [University of Tabuk Graduates Dashboard](https://github.com/rawabi3/University-of-tabuk) | Interactive dashboard of graduates by gender, nationality and major | Power BI |
