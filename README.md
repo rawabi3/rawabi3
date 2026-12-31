@@ -30,6 +30,7 @@ I turn data into clear, actionable insights and design user-centered digital sol
 
 | Project | Description | Tools |
 |---|---|---|
+| [Misar (مِسار) – Smart Trip Planner](https://github.com/rawabi3/Misar-Smart-Trip-Planner) | Replit Hackathon (Tuwaiq Club, University of Tabuk): platform that brings Saudi tourism companies into one place and plans a full trip by destination, days and budget | Replit, React, PostgreSQL |
 | [Saudi Gov Services QA](https://github.com/rawabi3/saudi-gov-services-qa) | QA assistant for Saudi e-services comparing a base LLM, LoRA fine-tuning and RAG, evaluated with an LLM judge | Python, Transformers, PEFT, RAG, Gradio |
 | [Movie Recommender](https://github.com/rawabi3/movie-recommender) | Web app that recommends movies, built with Streamlit and the TMDB API | Python, Streamlit |
 | [Teachme – UX Case Study](https://github.com/rawabi3/Teachme-UX-Case-Study) | UX/UI case study for a tutoring app: iOS app, web dashboard and website ([Behance](https://www.behance.net/gallery/217720717/Teachme)) | UX/UI Design |
